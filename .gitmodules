@@ -4,3 +4,6 @@
 [submodule "meta-rockchip"]
 	path = meta-rockchip
 	url = /repo/openembedded/meta-rockchip/
+[submodule "openembedded-core"]
+	path = openembedded-core
+	url = /repo/openembedded/openembedded-core
