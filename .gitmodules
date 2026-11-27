@@ -1,0 +1,3 @@
+[submodule "meta-openembedded"]
+	path = meta-openembedded
+	url = /repo/openembedded/meta-openembedded/
