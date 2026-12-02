@@ -7,3 +7,9 @@
 [submodule "openembedded-core"]
 	path = openembedded-core
 	url = /repo/openembedded/openembedded-core
+[submodule "meta-labgrid"]
+	path = meta-labgrid
+	url = /repo/openembedded/meta-labgrid
+[submodule "bitbake"]
+	path = bitbake
+	url = /repo/openembedded/bitbake
