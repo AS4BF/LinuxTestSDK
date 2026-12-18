@@ -13,3 +13,6 @@
 [submodule "bitbake"]
 	path = bitbake
 	url = /repo/openembedded/bitbake
+[submodule "meta-test"]
+	path = meta-test
+	url = /repo/openembedded/meta-test
